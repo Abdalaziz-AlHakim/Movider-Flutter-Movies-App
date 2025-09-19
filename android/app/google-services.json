@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979576436333",
+    "project_id": "movieexplorer-73d97",
+    "storage_bucket": "movieexplorer-73d97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979576436333:android:483a936507d9a551903164",
+        "android_client_info": {
+          "package_name": "com.example.movie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZsHAxS1Haz54ZgbltTdzjaneMtvcQvAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
